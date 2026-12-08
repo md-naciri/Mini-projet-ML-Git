@@ -1,4 +1,4 @@
-# Atelier 2 — Mini-projet ML + Git
+# Reproducible ML baseline
 
 Baseline ML reproductible + versioning Git + collaboration GitHub (PR, branches, tag `v0.1.0`).
 
